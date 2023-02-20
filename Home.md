@@ -1,1 +1,3 @@
-Welcome to the Revive wiki!
+# Revive 게임서버 제작일지
+
+- 21년 12월 31을 시작으로 1주차부터 19주차까지 작성했던 일지입니다
